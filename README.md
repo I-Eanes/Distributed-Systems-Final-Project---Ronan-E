@@ -6,3 +6,6 @@ Setup/Run instructions:
     *Please note: client runs much faster as it does not contain the 1-10s delay, though this makes it much more difficult to view the effect of the Operational Transformations
    ** Additionally they can be ran interchangeably with one of each but testing was done as extensively with this.
 5. The programs should run from this point as each text box is interacted with, the terminals are useful to keep up to see how the messages are passed back and forth and when OT is triggered
+
+AI Disclosure:
+   AI was never directly used on the code or written documents within this project however while searching for functional and bug related issues, I did review the automatically generated AI overview to see if it could prove helpful or at least cite resources that would assist in resolving issues.
