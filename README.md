@@ -8,4 +8,4 @@ Setup/Run instructions:
 5. The programs should run from this point as each text box is interacted with, the terminals are useful to keep up to see how the messages are passed back and forth and when OT is triggered
 
 AI Disclosure:
-   AI was never directly used on the code or written documents within this project however while searching for functional and bug related issues, I did review the automatically generated AI overview to see if it could prove helpful or at least cite resources that would assist in resolving issues.
+   AI was never directly used on the code or written documents within this project however while searching for functional and bug related issues, I did review the automatically generated AI overview to see if it could prove helpful or at least cite resources that would assist in resolving issues. I often found the linked sources more useful than the AI generated responses themselves but it did still aid in providing me with those sources.
